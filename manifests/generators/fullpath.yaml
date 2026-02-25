@@ -1,7 +1,7 @@
 apiVersion: qlik.com/v1
 kind: FullPath
 metadata:
-  name: {{template-agent}}
+  name: testy-agent
 fieldSpecs:
   - kind: HelmChart
     path: chartHome
